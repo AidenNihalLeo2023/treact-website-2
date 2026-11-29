@@ -398,8 +398,11 @@ FEATURES ↓
 .features__grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 64px 40px;
-    margin-top: 64px;
+    column-gap: 40px;
+    row-gap: 64px;
+
+    max-width: 1200px;
+    margin: 64px auto 0;
 }
 
 .feature {
